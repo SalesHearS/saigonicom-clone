@@ -1,0 +1,241 @@
+/*
+Theme Name: Zephyr Child
+Template: Zephyr
+Version: 1.0
+Author:	UpSolution
+Theme URI: http://zephyr.us-themes.com/
+Author URI: http://us-themes.com/
+*/
+
+/*Add your own styles here:*/
+.w-iconbox-title {
+  font-weight: bold;
+  color: #e75437;
+}
+#counter .w-image-h img {
+  height: 64px;
+  width: auto;
+}
+.wd-info-box {
+  display: flex;
+  align-items: stretch;
+  flex-direction: column;
+}
+.box-icon-align-left {
+  flex-direction: row;
+}
+.wd-info-box .box-icon-wrapper {
+  flex: 0 0 auto;
+  line-height: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box-icon-align-left .box-icon-wrapper {
+  margin-right: 20px;
+  max-width: 50%;
+}
+.wd-info-box .info-box-content {
+  position: relative;
+  flex: 1 1 auto;
+}
+.wd-info-box .info-box-content p {
+  font-size: 18px;
+  font-weight: bold;
+  color: #e75437;
+}
+.wd-info-box .info-box-icon {
+  display: inline-block;
+  transition: all 0.25s ease;
+}
+.box-with-icon .info-box-icon {
+  overflow: hidden;
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.w-popup-box-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.block-partners .list-partners-logo .post_image {
+  display: block;
+  background: #fff;
+  border: 1px solid #eee;
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 66.67%;
+}
+.block-partners .list-partners-logo img {
+  max-width: 90%;
+  width: auto !important;
+  -o-object-fit: contain;
+  object-fit: contain;
+  height: 90% !important;
+  position: absolute;
+  width: 100%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  object-fit: contain !important;
+}
+nav.type_mobile .w-nav-title {
+  color: var(--color-content-link) !important;
+}
+.block-title {
+  background: url(../../uploads/2021/05/SHARP-1.png) no-repeat 50% 100%;
+  padding: 15px 0 40px !important;
+  margin-bottom: 20px;
+}
+.footer_widget_title {
+  margin-bottom: 20px;
+  font-size: 14px;
+  line-height: 23px;
+  font-weight: 600;
+  color: #fff;
+  text-transform: uppercase;
+}
+.footer_widget_title:after {
+  content: "";
+  width: 100px;
+  height: 2px;
+  background: #fff;
+  display: block;
+  margin-top: 5px;
+}
+.footer-info p {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+.footer-info p i {
+  margin-right: 5px;
+}
+.w-nav.type_mobile.m_align_left
+  .menu-item-has-children
+  > .w-nav-anchor
+  .w-nav-arrow {
+  color: #e75437;
+}
+
+.block-services .bb-top-title {
+  text-transform: uppercase;
+}
+.w-filter.state_desktop.style_drop_default .w-filter-item-title,
+.select2-selection,
+select,
+input:not([type="submit"]) {
+  min-height: 2.8em !important;
+  line-height: 2.8em !important;
+  background: #fff !important;
+  color: #333 !important;
+}
+#counter .wpb_wrapper {
+  width: 200px;
+  height: 200px;
+  background-color: #fff;
+  border-radius: 50%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  justify-content: center;
+}
+#counter .wpb_wrapper:hover {
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+@media screen and (max-width: 480px) {
+  .welcome-text {
+    display: none;
+  }
+  #counter .w-image-h img {
+    height: 48px;
+    width: auto;
+  }
+  #counter .wpb_wrapper {
+    width: 150px;
+    height: 150px;
+  }
+  #counter .w-counter-title {
+    font-size: 14px !important;
+  }
+}
+
+/* Các tiện ích của văn phòng ảo */
+.row-virtual-office-utilities .g-cols.wpb_row {
+    margin: 20px 0;
+}
+
+.virtual-office-utilities {
+    position: relative;
+    min-height: 108px;
+}
+
+.virtual-office-utilities .w-iconbox-icon {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    padding-right: 10px;
+
+    border-right: 2px solid black;
+}
+
+.virtual-office-utilities .w-iconbox-icon::after {
+    
+}
+
+.virtual-office-utilities .w-iconbox-meta .w-iconbox-title {
+    position: absolute;
+    left: 50px;
+}
+
+.virtual-office-utilities .w-iconbox-meta .w-iconbox-text {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    line-height: 1.6;
+    text-align: left;
+}
+
+@media screen and (max-width: 480px) {
+  .virtual-office-utilities .w-iconbox-meta .w-iconbox-text p {
+    line-height: 1.2;
+  }
+}
+
+/* Contact form 7 - get name & phone */
+.kl-ctf7-name-phone {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.kl-ctf7-name-phone .wpcf7-form-control-wrap {
+  width: 25%;
+}
+
+.kl-ctf7-name-phone input.wpcf7-form-control {
+  margin-top: 5px;
+}
+
+.kl-ctf7-name-phone input.wpcf7-form-control {
+  border: 1px solid #e75437;
+}
+
+@media screen and (max-width: 480px) {
+  .kl-ctf7-name-phone {
+    flex-direction: column;
+  }
+
+  .kl-ctf7-name-phone .wpcf7-form-control-wrap {
+    width: 100%;
+  }
+
+  .kl-ctf7-name-phone input.wpcf7-form-control {
+    width: 100%;
+  }
+}
