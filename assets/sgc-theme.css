@@ -228,3 +228,6 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px rgba(255,199,44,.6)
 .sgc-6vp b{display:block;padding:10px 12px 2px;font-size:16px;color:#C4500A}
 .sgc-6vp span{display:block;padding:0 12px 12px;font-size:14px}
 @media (max-width:767px){.sgc-anh-vp{grid-template-columns:repeat(2,1fr);gap:8px}.sgc-6vp{grid-template-columns:repeat(2,1fr);gap:10px}.sgc-6vp b{font-size:14px}.sgc-6vp span{font-size:12.5px}}
+
+/* Bài viết: ẩn số bình luận (site tĩnh không có bình luận) */
+.w-post-elm.post_comments{display:none!important}
