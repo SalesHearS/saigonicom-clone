@@ -174,3 +174,22 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px rgba(255,199,44,.6)
 /* Ảnh tròn cô chủ trên điện thoại, khi ảnh nền khối báo giá bị ẩn */
 .sgc-avatar-mob{display:none}
 @media (max-width:1023px){.sgc-avatar-mob{display:block;width:120px;height:120px;border-radius:50%;margin:0 auto 14px;box-shadow:0 0 0 4px rgba(255,255,255,.85)}}
+
+/* Đội ngũ SAIGONICOM (ảnh chụp 20/12/2026) */
+.sgc-doi-ngu{text-align:center}
+.sgc-doi-ngu h2{color:var(--sgc-cam-dam);margin-bottom:6px}
+.sgc-doi-ngu p{max-width:720px;margin:0 auto 16px;color:#5a4634}
+.sgc-doi-ngu img{width:100%;height:auto;border-radius:12px;box-shadow:0 6px 24px rgba(122,52,6,.15)}
+/* Hộp tư vấn viên cuối bài viết */
+.sgc-tu-van{display:flex;gap:18px;align-items:center;border:2px solid var(--sgc-vang);background:var(--sgc-vang-nhat);border-radius:12px;padding:16px 18px;margin:28px 0 8px}
+.sgc-tu-van img{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 15%;flex:0 0 96px;background:#ddd}
+.sgc-tu-van h3{margin:0 0 4px;font-size:1.1em;color:var(--sgc-cam-dam)}
+.sgc-tu-van p{margin:0 0 8px}
+.sgc-tu-van .sgc-btn{display:inline-block;margin:2px 6px 2px 0}
+@media(max-width:600px){.sgc-tu-van{flex-direction:column;text-align:center}}
+/* Bảng trong bài viết cuộn ngang trên điện thoại */
+.w-post-elm.post_content table{display:block;overflow-x:auto;max-width:100%;border-collapse:collapse}
+.w-post-elm.post_content th,.w-post-elm.post_content td{min-width:120px;padding:8px 10px;border:1px solid #f1d9b8;vertical-align:top}
+.w-post-elm.post_content thead th{background:var(--sgc-vang-nhat);color:var(--sgc-nau)}
+/* Ảnh đại diện bài viết mới: giữ phần chữ bên trái khi khung cắt */
+.w-grid-item img[src*="uploads/2026/12/bai-"]{object-fit:cover;object-position:0 50%}
