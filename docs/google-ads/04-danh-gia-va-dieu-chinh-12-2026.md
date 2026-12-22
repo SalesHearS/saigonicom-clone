@@ -31,7 +31,7 @@ Website đã gửi sự kiện `generate_lead` lên GA4 (G-ZZ32BNNHH9) với tha
 Chặn số liệu ảo: không ghi khi trình duyệt là bot tự động (`navigator.webdriver`), mỗi loại hành động chỉ ghi một lần mỗi phiên. Trang chuyển hướng cũ nay giữ nguyên `gclid` và `utm_*` khi chuyển, nên không mất nguồn quảng cáo.
 
 Việc còn lại (cần chủ tài khoản bấm):
-1. Trong GA4 đánh dấu `generate_lead` là **sự kiện chính** (key event).
+1. Đã xong 22/12: `generate_lead` đã được đánh dấu là **sự kiện chính** trong GA4 (sự kiện đã về từ website).
 2. Liên kết GA4 với Google Ads 946-276-9445, nhập `generate_lead` làm chuyển đổi. Hoặc tạo chuyển đổi trực tiếp trong Google Ads rồi điền mã AW và nhãn vào `assets/lead-tracking.js`.
 3. Đặt **form_submit** và **cuộc gọi từ quảng cáo** là chuyển đổi chính; `zalo_click`, `phone_click` trên web là chuyển đổi phụ cho tới khi đối chiếu được với số khách thật trong Google Sheet.
 
