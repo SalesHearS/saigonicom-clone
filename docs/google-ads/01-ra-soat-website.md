@@ -27,14 +27,14 @@ Ký hiệu: **Đã sửa** = đã làm trong nhánh `google-ads-chuan-bi-12-2026
 |---|---|---|
 | 6 | 48 trang dịch vụ, văn phòng, liên hệ, giới thiệu không có thẻ mô tả (meta description). | **Đã sửa**: viết mô tả riêng cho từng trang, 120–160 ký tự, có dịch vụ, khu vực và lời mời liên hệ. |
 | 7 | Không có dữ liệu có cấu trúc về doanh nghiệp (LocalBusiness). | **Đã sửa**: thêm `ProfessionalService` vào trang chủ và trang Liên hệ (tên, mã số thuế, địa chỉ, hotline, email, Facebook, Zalo). **Cần quyết**: tên pháp lý. Chân trang ghi "Công ty TNHH Saigonicom", còn trang Giới thiệu ghi "Công ty TNHH Tư vấn Đầu tư Saigonicom". |
-| 8 | Không có `robots.txt` và `sitemap.xml`. | **Đã sửa**: thêm cả hai, dùng tên miền `https://saigonicom.com/`. Chỉ có tác dụng khi website chạy ở gốc tên miền đó. |
+| 8 | Không có `robots.txt` và `sitemap.xml`. | **Đã sửa**: thêm cả hai, dùng tên miền `https://saigonicom.vn/` (Saigonicom chốt ngày 22/12/2026). Chỉ có tác dụng khi website chạy ở gốc tên miền đó. |
 | 9 | Các trang WooCommerce thừa (giỏ hàng, thanh toán, cửa hàng, tài khoản, đăng nhập, trang tìm kiếm, trang tác giả) vẫn để Google lập chỉ mục. | **Đã sửa**: gắn `noindex, follow`, bỏ khỏi sitemap. |
 | 10 | Tiêu đề trang chủ dài 213 ký tự (Google chỉ hiện khoảng 60). | **Nên làm**: đề xuất "Saigonicom – Thành lập công ty, kế toán thuế, văn phòng ảo TP.HCM". Chưa đổi vì là nội dung chính, chờ HearS đồng ý. |
 | 11 | Trang chủ, trang Cho thuê văn phòng và 5 trang portfolio không có thẻ H1. | **Nên làm**: thêm H1 khi chỉnh giao diện. |
 | 12 | Hai trang "Dịch vụ giải thể công ty" (Việt Nam và nước ngoài) trùng tiêu đề. | **Nên làm**: đổi thành "Giải thể công ty Việt Nam" và "Giải thể công ty vốn nước ngoài". |
 | 13 | Khoảng 80% ảnh không có văn bản thay thế (alt). | **Nên làm** dần theo trang đích chạy quảng cáo. |
 | 14 | Một ảnh banner hỏng trên trang Cho thuê văn phòng ảo giá rẻ (`banner_cho_thue_van_phong_ao_gia_re.png` không có trong bản sao). | **Nên làm**: lấy lại ảnh từ site gốc hoặc thay ảnh khác. |
-| 15 | Thẻ `canonical` và `og:url` là đường dẫn tương đối (`./`). | **Nên làm** khi đã chốt tên miền: đổi sang địa chỉ đầy đủ `https://saigonicom.com/...`. |
+| 15 | Thẻ `canonical` và `og:url` là đường dẫn tương đối (`./`). | **Đã sửa**: đổi sang địa chỉ đầy đủ `https://saigonicom.vn/...` trên 80 trang. |
 | 16 | Tiêu đề và đường dẫn vẫn dùng "Quận 1, Bình Thạnh, Tân Bình…". Từ 01/07/2025 TP.HCM không còn cấp quận. | Giữ đường dẫn vì khách vẫn tìm theo tên quận cũ. Mô tả mới ghi "Quận 1 cũ" và địa chỉ ghi theo phường mới. |
 
 ## 3. Tốc độ tải trang (ảnh hưởng điểm chất lượng quảng cáo)
@@ -46,6 +46,4 @@ Ký hiệu: **Đã sửa** = đã làm trong nhánh `google-ads-chuan-bi-12-2026
 ## 4. Lưu trữ và tên miền
 
 - Repo đang dựng cho GitHub Pages ở đường dẫn dự án `/saigonicom-clone/`. Google Ads cần URL cuối cùng ổn định trên tên miền của doanh nghiệp.
-- **Cần quyết**: quảng cáo trỏ về đâu trong thời gian chờ HearS nhận lại website?
-  1. Trỏ `saigonicom.com` sang bản trong repo này (GitHub Pages hoặc hosting khác), hoặc
-  2. Chạy quảng cáo về `saigonicom.com` hiện tại (WordPress) và áp dụng cùng các sửa lỗi ở mục 1 lên đó.
+- **Đã quyết (22/12/2026):** dùng tên miền `saigonicom.vn` cho bản trong repo này. Hiện `saigonicom.vn` đang chạy website WordPress cũ; khi trỏ DNS sang GitHub Pages, website cũ sẽ không còn hiện ở tên miền này. Các bản ghi DNS cần đặt nằm trong `README.md`.
