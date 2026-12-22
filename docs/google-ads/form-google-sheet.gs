@@ -20,8 +20,12 @@ var SHEET_LOC = 'Bị lọc';
 var HEADERS = ['Thời gian', 'Họ tên', 'Điện thoại', 'Email', 'Nhu cầu / Dịch vụ', 'Nội dung', 'Trang gửi',
   'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'gclid', 'Ghi chú'];
 
-// Để trống nếu không muốn nhận email báo khách mới. Ví dụ: 'saigonicom@gmail.com'
+// Email báo khách mới: gửi về chính tài khoản Google đang chạy script (chủ bảng tính).
+// Muốn gửi tới địa chỉ khác thì điền vào đây, ví dụ 'saigonicom@gmail.com'.
 var EMAIL_BAO_KHACH_MOI = '';
+// Chỉ gửi email trong tháng đầu: tự dừng sau hết ngày 22/01/2027 (giờ Việt Nam).
+// Sau ngày này khách vẫn vào trang "Khách" như bình thường.
+var EMAIL_DEN_HET = new Date('2027-01-23T00:00:00+07:00');
 
 function doPost(e) {
   var p = (e && e.parameter) || {};
@@ -44,15 +48,31 @@ function doPost(e) {
       clean_(p.utm_term), clean_(p.gclid), ghiChu.join('; ')
     ]);
 
-    if (!biLoc && EMAIL_BAO_KHACH_MOI) {
-      MailApp.sendEmail(EMAIL_BAO_KHACH_MOI, 'Khách mới từ website SAIGONICOM: ' + (clean_(p.hoTen) || phone),
-        'Họ tên: ' + clean_(p.hoTen) + '\nĐiện thoại: ' + phone + '\nEmail: ' + clean_(p.email) +
-        '\nNhu cầu: ' + clean_(p.nhuCau) + '\nNội dung: ' + clean_(p.noiDung) + '\nTrang: ' + clean_(p.trang));
-    }
+    if (!biLoc && ghiChu.join('').indexOf('Trùng') < 0) baoKhachMoi_(p, phone);
     return json_({ ok: !biLoc });
   } finally {
     lock.releaseLock();
   }
+}
+
+// Gửi email báo khách mới. Lỗi gửi mail (hết hạn mức, chưa cấp quyền) không làm mất dòng khách đã ghi.
+function baoKhachMoi_(p, phone) {
+  if (new Date() >= EMAIL_DEN_HET) return;
+  try {
+    var to = EMAIL_BAO_KHACH_MOI || Session.getEffectiveUser().getEmail();
+    if (!to) return;
+    MailApp.sendEmail(to, 'Khách mới từ website SAIGONICOM: ' + (clean_(p.hoTen) || phone),
+      'Họ tên: ' + clean_(p.hoTen) + '\nĐiện thoại: ' + phone + '\nEmail: ' + clean_(p.email) +
+      '\nNhu cầu: ' + clean_(p.nhuCau) + '\nNội dung: ' + clean_(p.noiDung) + '\nTrang: ' + clean_(p.trang) +
+      '\n\nDanh sách đầy đủ ở trang "Khách" của bảng tính SAIGONICOM - Khách để lại thông tin.');
+  } catch (err) {
+    console.error('Không gửi được email báo khách mới: ' + err);
+  }
+}
+
+// Chạy một lần trong trình soạn thảo để Google hỏi quyền gửi email và thử gửi 1 email.
+function thuGuiEmail() {
+  baoKhachMoi_({ hoTen: 'TEST email báo khách mới', nhuCau: 'Thử', trang: 'trình soạn thảo Apps Script' }, '0000000000');
 }
 
 function doGet() {
