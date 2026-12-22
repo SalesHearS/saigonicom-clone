@@ -19,7 +19,7 @@
  * mỗi loại hành động chỉ ghi 1 lần mỗi phiên, để số liệu Smart Bidding không bị thổi phồng.
  */
 window.SAIGONICOM_TRACKING = window.SAIGONICOM_TRACKING || {
-  ga4Id: "",
+  ga4Id: "G-ZZ32BNNHH9",
   adsId: "",
   adsLabels: {
     phone_click: "",
