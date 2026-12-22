@@ -5,7 +5,8 @@
  *   ga4Id        Mã đo lường GA4, dạng "G-XXXXXXXXXX"
  *   adsId        Mã Google Ads, dạng "AW-XXXXXXXXXX"
  *   adsLabels    Nhãn chuyển đổi Google Ads cho từng hành động (lấy trong Google Ads > Mục tiêu > Chuyển đổi)
- *   formEndpoint Địa chỉ nhận form (Google Apps Script, Formspree...). Để trống thì form mở email như cũ.
+ *   formEndpoint Địa chỉ Web App của Google Apps Script (dạng https://script.google.com/macros/s/.../exec),
+ *                xem docs/google-ads/form-google-sheet.gs. Để trống thì form mở email như cũ.
  *
  * Hành động được tính là khách thật liên hệ:
  *   phone_click     bấm số hotline (tel:)
@@ -46,6 +47,14 @@ window.SAIGONICOM_TRACKING = window.SAIGONICOM_TRACKING || {
     if (cfg.ga4Id) window.gtag("config", cfg.ga4Id);
     if (cfg.adsId) window.gtag("config", cfg.adsId);
   }
+
+  // Ghi lại nguồn quảng cáo của lượt vào trang (utm, gclid) để form gửi kèm vào Google Sheet.
+  try {
+    var q = new URLSearchParams(location.search), attr = {};
+    ["utm_source", "utm_medium", "utm_campaign", "utm_term", "gclid"].forEach(function (k) { if (q.get(k)) attr[k] = q.get(k).slice(0, 200); });
+    if (Object.keys(attr).length) sessionStorage.setItem("sgc_attr", JSON.stringify(attr));
+    if (!sessionStorage.getItem("sgc_landing")) sessionStorage.setItem("sgc_landing", location.pathname);
+  } catch (e) {}
 
   var sent = {};
   function alreadySent(action) {

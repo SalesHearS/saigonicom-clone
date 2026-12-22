@@ -43,6 +43,22 @@
     return t.replace(/\s*\.\.\..*$/, "").trim();
   }
 
+  // Tên cột cố định gửi tới Google Sheet (xem docs/google-ads/form-google-sheet.gs).
+  function keyOf(el) {
+    var hint = ((el.getAttribute("aria-label") || "") + " " + (el.getAttribute("placeholder") || "") + " " + (el.name || "")).toLowerCase();
+    var type = (el.type || "").toLowerCase();
+    if (type === "tel" || /minlength|điện thoại|dien-thoai|phone/.test(hint)) return "dienThoai";
+    if (type === "email" || /email/.test(hint)) return "email";
+    if (el.tagName === "SELECT" || /nhu cầu|nhu-cau|dịch vụ|menu-/.test(hint)) return "nhuCau";
+    if (el.tagName === "TEXTAREA" || /nội dung|textarea/.test(hint)) return "noiDung";
+    if (/họ tên|ho-ten|your-name|text-106|text_1/.test(hint)) return "hoTen";
+    return "khac";
+  }
+
+  function attribution() {
+    try { return JSON.parse(sessionStorage.getItem("sgc_attr") || "{}"); } catch (e) { return {}; }
+  }
+
   function normalizePhone(v) {
     return (v || "").replace(/[\s.\-()]/g, "").replace(/^\+84/, "0").replace(/^84(?=\d{9}$)/, "0");
   }
@@ -101,11 +117,15 @@
       var val = (el.value || "").trim();
       if (!val) continue;
       var label = labelOf(el);
-      data[label] = val;
+      var key = keyOf(el);
+      data[key] = data[key] ? data[key] + " | " + val : val;
       lines.push(label + ": " + val);
     }
-    data["Trang"] = location.href;
+    data.trang = location.href;
     lines.push("Trang: " + location.href);
+    var attr = attribution();
+    for (var a in attr) data[a] = attr[a];
+    data.website_url = "";
     return { lines: lines, data: data };
   }
 
@@ -165,7 +185,7 @@
     if (typeof window.saigonicomTrackLead === "function") window.saigonicomTrackLead("form_submit");
 
     if (cfg.formEndpoint) {
-      var body = new FormData();
+      var body = new URLSearchParams();
       for (var k in payload.data) body.append(k, payload.data[k]);
       fetch(cfg.formEndpoint, { method: "POST", body: body, mode: "no-cors" })
         .then(function () {

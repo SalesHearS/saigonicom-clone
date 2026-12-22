@@ -77,8 +77,8 @@ Bắt đầu với 3 chiến dịch đầu, thêm "Thay đổi GPKD" khi đã �
 
 Cần làm khi có nơi nhận form:
 
-- **Nơi nhận form (`formEndpoint`):** đề xuất Google Apps Script ghi vào Google Sheet và gửi email báo cho Saigonicom (miễn phí, HearS tự quản). Hoặc dùng dịch vụ như Formspree.
-- **Kiểm tra phía máy chủ:** kiểm tra lại số điện thoại và ô bẫy ở nơi nhận, vì bot có thể gửi thẳng tới địa chỉ nhận mà bỏ qua trình duyệt.
+- **Nơi nhận form (`formEndpoint`):** đã chọn Google Sheet trong thư mục Drive của HearS. Mã Apps Script ở `docs/google-ads/form-google-sheet.gs`: ghi khách vào trang "Khách", đưa lượt nghi bot (ô bẫy, số điện thoại sai) sang trang "Bị lọc", đánh dấu số gửi trùng trong 30 phút, lưu nguồn quảng cáo (utm, gclid). Sau khi triển khai Web App, dán URL vào `formEndpoint` trong `assets/lead-tracking.js`.
+- **Kiểm tra phía máy chủ:** đã có trong mã Apps Script (kiểm tra lại số điện thoại và ô bẫy, vì bot có thể gửi thẳng tới địa chỉ nhận mà bỏ qua trình duyệt).
 - **reCAPTCHA v3 hoặc Cloudflare Turnstile:** thêm khi có nơi nhận form (cần tạo khóa bằng tài khoản của HearS).
 
 ## 6. Việc cần HearS và RIKY cung cấp
