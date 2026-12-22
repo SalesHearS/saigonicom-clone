@@ -53,7 +53,14 @@ miễn phí, là gì, mẫu, biểu mẫu, tải, download, tự làm, tự thà
 - Ảnh người chụp mới được chỉnh nét, ảnh cũ có logo cũ được thay.
 - Tiêu đề trang chủ: "SAIGONICOM: Thành lập công ty, kế toán thuế, văn phòng ảo TP.HCM và Đà Nẵng".
 
-## 7. Cần Saigonicom xác nhận
+## 7. Saigonicom đã trả lời (22/12)
+
+- Ưu đãi trên form: còn áp dụng, giữ.
+- Ba lời khách hàng trên trang chủ: khách thật, giữ.
+- Số máy bàn (028): giữ nguyên, Saigonicom kiểm tra lại.
+- Loại chiến dịch: đồng ý chạy Tìm kiếm. Cấu trúc soạn sẵn ở file 05.
+
+## Câu hỏi đã gửi
 
 - Ưu đãi "Giảm 50% khai thuế ban đầu, giảm 20% lương kế toán 3 tháng đầu" đang hiện trên form nhiều trang: còn áp dụng không? Quảng cáo không được nêu ưu đãi đã hết.
 - Ba lời khách hàng trên trang chủ (ảnh 2016) có phải khách thật không? Nếu không, nên gỡ.
