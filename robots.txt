@@ -1,0 +1,9 @@
+# robots.txt cho saigonicom.com
+# Chỉ có tác dụng khi nằm ở gốc tên miền (https://saigonicom.com/robots.txt).
+# Các trang cart, checkout, my-account, login-page, shop, search-results-page đã gắn noindex trong trang,
+# nên không chặn ở đây để Google đọc được thẻ noindex.
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://saigonicom.com/sitemap.xml

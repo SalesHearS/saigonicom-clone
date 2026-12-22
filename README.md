@@ -26,3 +26,10 @@ Mở địa chỉ mà lệnh in ra (thường là `http://localhost:3000`). Tran
 - Không có file `CNAME` (chưa gắn domain riêng).
 - File `.nojekyll` để GitHub Pages phục vụ thư mục bắt đầu bằng dấu gạch dưới.
 - `404.html` dùng header/footer của site. Trên GitHub Pages, thẻ `<base>` trỏ về `/saigonicom-clone/` khi URL nằm trong dự án đó.
+
+## Google Ads và đo chuyển đổi
+
+- Tài liệu cho đợt quảng cáo: `docs/google-ads/`.
+- `assets/lead-tracking.js`: đo bấm gọi, Zalo, Messenger, SMS, gửi form. Chỉ chạy khi điền mã GA4 / Google Ads ở đầu file.
+- `assets/static-forms.js`: kiểm tra số điện thoại, ô bẫy chống bot, gửi tới `formEndpoint` nếu đã cấu hình, nếu chưa thì mở email như trước.
+- `robots.txt`, `sitemap.xml`: dùng tên miền `https://saigonicom.com/`.
