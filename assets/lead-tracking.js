@@ -28,7 +28,7 @@ window.SAIGONICOM_TRACKING = window.SAIGONICOM_TRACKING || {
     sms_click: "",
     form_submit: ""
   },
-  formEndpoint: ""
+  formEndpoint: "https://script.google.com/macros/s/AKfycbyuwzb9SqpAhua4bQT3Tfcy9wJWPDoYJA699zPPJpSNVoxKm3QEiVb81DTAJZ--VAp8Tg/exec"
 };
 
 (function () {
