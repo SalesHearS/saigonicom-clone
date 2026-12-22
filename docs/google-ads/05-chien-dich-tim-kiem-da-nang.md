@@ -10,7 +10,7 @@ Saigonicom đồng ý ngày 22/12: đợt đầu chạy chiến dịch **Tìm ki
 - Ngôn ngữ: tiếng Việt, tiếng Anh.
 - Lịch: thứ 2 đến thứ 7, 7:30 đến 21:00.
 - Đặt giá thầu 2 đến 4 tuần đầu: Tối đa hóa lượt click, giới hạn CPC 60.000đ (theo khoảng CPC RIKY gửi). Khi có 15 đến 30 chuyển đổi thật, chuyển sang Tối đa hóa lượt chuyển đổi.
-- Ngân sách: theo bảng RIKY (khoảng 15 triệu đồng tháng đầu; 60% văn phòng ảo, 20% thành lập công ty, 20% kế toán thuế). Chủ tài khoản đặt.
+- Ngân sách: theo bảng RIKY (khoảng 15 triệu đồng tháng đầu; 20% thành lập công ty, 20% thuế và kế toán, phần còn lại theo bảng RIKY). Chủ tài khoản đặt.
 - Chuyển đổi: nhập sự kiện GA4 `generate_lead` sau khi liên kết GA4 với Ads; thêm chuyển đổi cuộc gọi từ quảng cáo.
 
 ## Tài sản dùng chung
