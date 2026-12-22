@@ -216,3 +216,15 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px rgba(255,199,44,.6)
   .sgc-uu-dai-cta .sgc-btn-cam{flex-basis:100%}
 }
 .post_content .sgc-uu-dai{margin:20px 0}
+
+/* Lưới ảnh văn phòng thật */
+.sgc-anh-vp{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:8px 0 16px}
+.sgc-anh-vp figure{margin:0}
+.sgc-anh-vp img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;display:block}
+.sgc-anh-vp figcaption{font-size:13px;color:#6b5a4a;margin-top:6px;line-height:1.35}
+.sgc-6vp{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:10px 0 18px}
+.sgc-6vp a{display:block;text-decoration:none!important;color:#2B1A0A!important;background:#fff;border:1px solid #F3D9B8;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(106,44,5,.06)}
+.sgc-6vp img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.sgc-6vp b{display:block;padding:10px 12px 2px;font-size:16px;color:#C4500A}
+.sgc-6vp span{display:block;padding:0 12px 12px;font-size:14px}
+@media (max-width:767px){.sgc-anh-vp{grid-template-columns:repeat(2,1fr);gap:8px}.sgc-6vp{grid-template-columns:repeat(2,1fr);gap:10px}.sgc-6vp b{font-size:14px}.sgc-6vp span{font-size:12.5px}}
