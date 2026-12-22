@@ -10,7 +10,7 @@ Author URI: http://us-themes.com/
 /*Add your own styles here:*/
 .w-iconbox-title {
   font-weight: bold;
-  color: #e75437;
+  color: #c4500a;
 }
 #counter .w-image-h img {
   height: 64px;
@@ -42,7 +42,7 @@ Author URI: http://us-themes.com/
 .wd-info-box .info-box-content p {
   font-size: 18px;
   font-weight: bold;
-  color: #e75437;
+  color: #c4500a;
 }
 .wd-info-box .info-box-icon {
   display: inline-block;
@@ -115,7 +115,7 @@ nav.type_mobile .w-nav-title {
   .menu-item-has-children
   > .w-nav-anchor
   .w-nav-arrow {
-  color: #e75437;
+  color: #c4500a;
 }
 
 .block-services .bb-top-title {
@@ -223,7 +223,7 @@ input:not([type="submit"]) {
 }
 
 .kl-ctf7-name-phone input.wpcf7-form-control {
-  border: 1px solid #e75437;
+  border: 1px solid #c4500a;
 }
 
 @media screen and (max-width: 480px) {
