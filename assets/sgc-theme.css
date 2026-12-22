@@ -215,3 +215,4 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px rgba(255,199,44,.6)
   .sgc-uu-dai-cta .sgc-btn{flex:1 1 45%}
   .sgc-uu-dai-cta .sgc-btn-cam{flex-basis:100%}
 }
+.post_content .sgc-uu-dai{margin:20px 0}
