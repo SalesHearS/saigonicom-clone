@@ -14,8 +14,11 @@ Ký hiệu: **Đã sửa** = đã làm trong nhánh `google-ads-chuan-bi-12-2026
 | 3 | Form liên hệ chỉ mở ứng dụng email (`mailto:`). Trên điện thoại nhiều người không cài ứng dụng email nên không gửi được, và không đo được ai đã gửi. | **Đã sửa một phần**: form giờ kiểm tra số điện thoại Việt Nam, email, có ô bẫy chống bot, chặn trình duyệt tự động, báo lỗi rõ và gợi ý gọi/Zalo. Đã có chỗ cắm địa chỉ nhận form (`formEndpoint`). **Cần quyết**: chọn nơi nhận form (đề xuất ở tài liệu 02). |
 | 4 | Không có thẻ Google (GA4, Google Ads). Bản sao đã gỡ GTM, gtag, Facebook Pixel cũ. | **Đã chuẩn bị**: thêm `assets/lead-tracking.js` vào 75 trang, đo bấm gọi, Zalo, Messenger, SMS và gửi form hợp lệ. Chưa chạy cho đến khi điền mã. **Cần quyết**: mã GA4 (`G-...`), mã Google Ads (`AW-...`) và nhãn chuyển đổi. |
 | 5 | Địa chỉ công ty ở chân trang ghi "45 Thạnh Thị Thanh" trong khi Văn phòng 2 ghi "45 Thạch Thị Thanh". | **Đã sửa** thành "Thạch Thị Thanh" (75 trang). Địa chỉ thống nhất giúp Google Maps và SEO địa phương. |
+| 5a | Chân trang ghi "TỔNG ĐÀI HỖ TRỢ 24/7" và 2 trang ghi "tư vấn miễn phí, tận nơi 24/7". Saigonicom đã yêu cầu không dùng "24/7" khi chưa chứng minh được. | **Đã sửa**: bỏ "24/7" (81 chỗ). |
+| 5b | Chưa có trang đích cho văn phòng ảo Đà Nẵng, ưu tiên số 1 của đợt quảng cáo. | **Đã thêm** trang `/cho-thue-van-phong-gia-re/cho-thue-van-phong-ao-gia-re/van-phong-ao-da-nang/`, có nút gọi, Zalo, form nhận báo giá chống bot, đo chuyển đổi, và mục "Văn phòng ảo tại Đà Nẵng" trong menu. **Cần quyết**: giá Đà Nẵng, địa chỉ văn phòng ảo Đà Nẵng, danh sách tiện ích của gói. |
 
 Điểm tốt đang có: thanh liên hệ cố định trên di động (Zalo, gọi, Messenger, SMS), hotline 0912 442 348 hiển thị ở đầu và cuối trang, Zalo `zalo.me/0912442348`, chat Tawk.to.
+
 
 ## 2. SEO và chất lượng trang đích
 

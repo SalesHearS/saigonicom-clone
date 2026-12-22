@@ -1,6 +1,10 @@
 # Kế hoạch Google Ads: lấy khách thật, giảm click ảo và bot
 
-Áp dụng cho đợt quảng cáo Saigonicom cùng RIKY, bắt đầu 22/12/2026. Tài liệu dùng chung cho HearS và RIKY.
+Áp dụng cho đợt quảng cáo Saigonicom cùng RIKY. Tài liệu dùng chung cho HearS và RIKY.
+
+**Đợt 1 (đã thống nhất trong nhóm Zalo):** văn phòng ảo Đà Nẵng là ưu tiên số 1, chiến dịch Đà Nẵng tách riêng, bật 27/12/2026, ngân sách tháng đầu khoảng 15 triệu đồng. TP.HCM chưa chạy lúc này. RIKY quyết định cấu trúc chiến dịch, từ khóa, giá thầu; Saigonicom quyết định giá, nội dung nói về dịch vụ và trang đích.
+
+**Khuôn khổ nội dung Saigonicom đặt ra:** viết đúng tên SAIGONICOM; chưa ghi giá Đà Nẵng cho đến khi chốt; không hứa chỗ ngồi coworking tại Đà Nẵng; không dùng "hợp pháp 100%", con số % tiết kiệm, "24/7"; dùng "Văn phòng ảo chỉ từ…" để khách không hiểu nhầm là thuê văn phòng thật.
 
 ## 1. Thế nào là một khách thật (chuyển đổi chính)
 
@@ -24,16 +28,19 @@ Mỗi loại hành động chỉ ghi 1 lần mỗi phiên, và không ghi khi tr
 
 - **Loại chiến dịch:** chỉ Tìm kiếm (Search). Chưa chạy Performance Max, Hiển thị (Display), Demand Gen hay YouTube ở giai đoạn đầu: các mạng này có tỷ lệ click ảo cao hơn và khó kiểm soát nơi hiện quảng cáo.
 - **Mạng:** bỏ chọn *Đối tác tìm kiếm của Google* và *Mạng Hiển thị*.
-- **Vị trí:** TP.HCM. Từ 01/07/2025, Bình Dương và Bà Rịa – Vũng Tàu đã nhập vào TP.HCM; kiểm tra Google Ads đã gộp chưa, nếu chưa thì thêm hai khu vực này.
+- **Vị trí:** đợt 1 là Đà Nẵng. Từ 01/07/2025, Quảng Nam đã nhập vào TP Đà Nẵng (gồm Hội An, Tam Kỳ, Điện Bàn); kiểm tra Google Ads đã gộp chưa, nếu chưa thì thêm khu vực Quảng Nam. Giai đoạn sau, chiến dịch TP.HCM cũng cần thêm Bình Dương và Bà Rịa – Vũng Tàu nếu Google chưa gộp.
 - **Tùy chọn vị trí:** chọn *Sự hiện diện: người ở hoặc thường xuyên ở vị trí mục tiêu*. Không chọn *người quan tâm đến vị trí*, vì sẽ hiện quảng cáo cho người ở nước ngoài và lưu lượng ảo.
 - **Ngôn ngữ:** tiếng Việt. Thêm tiếng Anh cho nhóm thành lập công ty vốn nước ngoài.
 - **Lịch chạy:** thứ Hai đến thứ Bảy, 7:30–21:00. Tiện ích cuộc gọi chỉ bật trong giờ có người nghe máy. Xem lại sau 2 tuần theo giờ có chuyển đổi.
 - **Thiết bị:** giữ cả máy tính và di động; theo dõi riêng tỷ lệ chuyển đổi trên di động.
 - **Giá thầu:** 1–2 tuần đầu dùng *Tối đa hóa lượt nhấp* có giới hạn giá mỗi lượt nhấp, hoặc CPC thủ công. Khi có từ khoảng 15 chuyển đổi chính trong 30 ngày, chuyển sang *Tối đa hóa lượt chuyển đổi*, rồi CPA mục tiêu.
 - **Tự động gắn thẻ (auto-tagging):** bật.
-- **Tiện ích:** cuộc gọi (0912 442 348), đường dẫn trang web tới từng dịch vụ, chú thích (ví dụ: Trọn gói, Tư vấn miễn phí, Nhiều văn phòng tại TP.HCM; Saigonicom xác nhận trước khi dùng), vị trí nếu có Google Business Profile.
+- **Tiện ích:** cuộc gọi (0912 442 348), đường dẫn trang web tới từng dịch vụ, chú thích (ví dụ cho Đà Nẵng: Hợp đồng rõ ràng, Nhận thư hộ, Hỗ trợ hồ sơ pháp lý; Saigonicom xác nhận trước khi dùng), vị trí nếu có Google Business Profile.
 
 ## 3. Cấu trúc tài khoản đề xuất
+
+Đợt 1: chiến dịch "Văn phòng ảo Đà Nẵng", trang đích `/cho-thue-van-phong-gia-re/cho-thue-van-phong-ao-gia-re/van-phong-ao-da-nang/`. Bảng dưới là cấu trúc cho TP.HCM ở giai đoạn sau.
+
 
 | Chiến dịch | Nhóm quảng cáo | Trang đích |
 |---|---|---|
