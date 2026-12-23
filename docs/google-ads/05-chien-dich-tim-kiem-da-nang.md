@@ -41,14 +41,14 @@ Saigonicom đồng ý ngày 22/12: đợt đầu chạy chiến dịch **Tìm ki
 **Tiêu đề (tối đa 30 ký tự)**
 
 - Văn Phòng Ảo Đà Nẵng (20)
-- Chỉ Từ 390K/Tháng (17)
+- Chỉ Từ 640K/Tháng (17)
 - 111 Lý Tự Trọng, Hải Châu (25)
 - Địa Chỉ Đăng Ký Kinh Doanh (26)
 - Hợp Đồng Rõ Ràng (16)
 - Hỗ Trợ Hồ Sơ Đặt Trụ Sở (23)
 - Nhận Thư, Báo Thư Cho Bạn (25)
 - Gọi 0912 442 348 (16)
-- Giảm 35% Giá Niêm Yết (21)
+- Giảm 20% Giá Niêm Yết (21)
 - Mở Chi Nhánh Tại Đà Nẵng (24)
 - Có Cả Hội An, Quảng Nam Cũ (26)
 - Xem Văn Phòng Trước Khi Ký (26)
@@ -58,8 +58,8 @@ Saigonicom đồng ý ngày 22/12: đợt đầu chạy chiến dịch **Tìm ki
 
 **Mô tả (tối đa 90 ký tự)**
 
-- Địa chỉ đăng ký kinh doanh tại 111 Lý Tự Trọng, Hải Châu. Từ 390.000đ/tháng, chưa VAT. (86)
-- Giá niêm yết 600.000đ/tháng, đang giảm 35%. Thanh toán theo năm 5.148.000đ đã gồm VAT. (86)
+- Địa chỉ đăng ký kinh doanh tại 111 Lý Tự Trọng, Hải Châu. Từ 640.000đ/tháng, chưa VAT. (86)
+- Giá niêm yết 800.000đ/tháng, đang giảm 20%. Thanh toán theo năm 8.448.000đ đã gồm VAT. (86)
 - Có hợp đồng và giấy tờ địa chỉ để nộp hồ sơ. Nhận thư và báo cho bạn khi có thư. (80)
 - Gọi hoặc nhắn Zalo 0912 442 348 để giữ chỗ và nhận báo giá ngay trong ngày. (75)
 
@@ -86,7 +86,7 @@ Saigonicom đồng ý ngày 22/12: đợt đầu chạy chiến dịch **Tìm ki
 - Nộp Hồ Sơ Trực Tuyến (20)
 - Bạn Không Cần Đi Lại (20)
 - Có Địa Chỉ Đặt Trụ Sở (21)
-- Trụ Sở Hải Châu 390K/Tháng (26)
+- Trụ Sở Hải Châu 640K/Tháng (26)
 - Gọi 0912 442 348 (16)
 - Kiểm Tra Tên Miễn Phí (21)
 - Hỗ Trợ Con Dấu, Chữ Ký Số (25)
