@@ -29,7 +29,7 @@ Bộ từ khóa dưới đây lấy từ file từ khóa RIKY gửi (tab "ĐÀ N
 **Điểm cần RIKY và Saigonicom xem lại trong mẫu quảng cáo:**
 - Mô tả 8 có "tiếp khách": chỉ giữ nếu gói tại Đà Nẵng thật sự có chỗ tiếp khách.
 - Tiêu đề 2 và Mô tả 6 có "Uy Tín": nên đổi sang điều cụ thể hơn, ví dụ "Hợp đồng rõ ràng".
-- Tiêu đề 12, Mô tả 8 và 10 còn chỗ trống giá. Giá Saigonicom gửi ngày 22/12: 600.000đ/tháng, đang giảm 20% còn 480.000đ/tháng (chưa VAT), 6.336.000đ/năm (đã VAT). Ví dụ tiêu đề: "Văn phòng ảo chỉ từ 480K" (24 ký tự). Ghi rõ "chưa VAT" ở mô tả, và ưu đãi không áp dụng cho công ty vốn nước ngoài, ngành có điều kiện, công ty còn công nợ cũ.
+- Tiêu đề 12, Mô tả 8 và 10 còn chỗ trống giá. Giá Đà Nẵng chốt ngày 23/12: 600.000đ/tháng, đang giảm 35% còn 390.000đ/tháng (chưa VAT), tức 13.000đ/ngày, 5.148.000đ/năm (đã VAT). Ví dụ tiêu đề: "Văn phòng ảo chỉ từ 390K" (24 ký tự). Ghi rõ "chưa VAT" ở mô tả, và ưu đãi không áp dụng cho công ty vốn nước ngoài, ngành có điều kiện, công ty còn công nợ cũ.
 - Địa chỉ văn phòng ảo Đà Nẵng: 111 Lý Tự Trọng, Phường Hải Châu, TP Đà Nẵng (địa chỉ cũ: Phường Thanh Bình, Quận Hải Châu; phường Thanh Bình nhập vào phường Hải Châu theo Nghị quyết 1659/NQ-UBTVQH15). Dùng cho tiện ích vị trí khi Saigonicom có Google Business Profile tại địa chỉ này.
 - Link chính đang để trống: dùng trang đích ở trên. Đường dẫn hiển thị gợi ý: saigonicom.vn/van-phong-ao/da-nang.
 - Bảng ngân sách 27/12–31/1 của RIKY chia 20% Thuế + Kế toán và 20% Thành lập công ty. Nếu hai phần này chạy tại Đà Nẵng, các trang dịch vụ hiện tại đang viết cho TP.HCM, cần thống nhất trang đích trước khi bật.
