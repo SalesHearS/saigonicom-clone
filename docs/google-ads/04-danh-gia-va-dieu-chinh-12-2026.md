@@ -6,13 +6,13 @@ Mục tiêu: mỗi lượt click trả tiền phải có đường ngắn nhất
 
 | Nhóm quảng cáo (Đà Nẵng) | Trang đích | Ghi chú |
 |---|---|---|
-| Văn phòng ảo Đà Nẵng, thuê địa chỉ đăng ký kinh doanh Đà Nẵng | /cho-thue-van-phong-gia-re/cho-thue-van-phong-ao-gia-re/van-phong-ao-da-nang/ | Giá 390.000đ/tháng (13.000đ/ngày) chưa VAT ngay đầu trang |
+| Văn phòng ảo Đà Nẵng, thuê địa chỉ đăng ký kinh doanh Đà Nẵng | /cho-thue-van-phong-gia-re/cho-thue-van-phong-ao-gia-re/van-phong-ao-da-nang/ | Giá 640.000đ/tháng (21.000đ/ngày) chưa VAT ngay đầu trang |
 | Thành lập công ty Đà Nẵng, dịch vụ thành lập công ty tại Đà Nẵng, mở công ty Đà Nẵng | /dich-vu-thanh-lap-cong-ty-tai-da-nang/ | Trang mới, có khối Gọi, Zalo, để lại số ngay dưới đoạn mở đầu |
 | Dịch vụ kế toán Đà Nẵng, kế toán thuế Đà Nẵng, báo cáo thuế Đà Nẵng | /dich-vu-ke-toan-thue-tai-da-nang/ | Trang mới, nêu hạn quyết toán 31/03/2027 |
 | Mở chi nhánh, văn phòng đại diện Đà Nẵng | /mo-chi-nhanh-van-phong-dai-dien-tai-da-nang/ | |
 | Cập nhật thông tin đăng ký doanh nghiệp Đà Nẵng, đổi mã ngành, chuẩn hóa dữ liệu | /doanh-nghiep-da-nang-chuan-hoa-du-lieu-dang-ky-kinh-doanh/ | Chủ đề nóng sau mốc 15/12/2026 của Sở Tài chính TP Đà Nẵng |
 
-Nguyên tắc: mỗi nhóm quảng cáo một trang đích, tiêu đề quảng cáo lặp lại đúng cụm từ khóa và đúng con số trên trang (390.000đ, chưa VAT).
+Nguyên tắc: mỗi nhóm quảng cáo một trang đích, tiêu đề quảng cáo lặp lại đúng cụm từ khóa và đúng con số trên trang (640.000đ, chưa VAT).
 
 ## 2. Loại chiến dịch
 
