@@ -83,6 +83,72 @@
     return null;
   }
 
+  // Báo lỗi ngay dưới ô sai, tô viền đỏ, rồi cuộn ô đó vào giữa màn hình (né thanh menu dính và thanh nút dưới đáy điện thoại).
+  function clearErrors(form) {
+    var old = form.querySelectorAll(".sgc-field-err");
+    for (var i = 0; i < old.length; i++) old[i].parentNode.removeChild(old[i]);
+    var bad = form.querySelectorAll(".sgc-invalid");
+    for (var j = 0; j < bad.length; j++) { bad[j].classList.remove("sgc-invalid"); bad[j].removeAttribute("aria-invalid"); }
+  }
+
+  function markField(el, text) {
+    el.classList.add("sgc-invalid");
+    el.setAttribute("aria-invalid", "true");
+    var note = document.createElement("div");
+    note.className = "sgc-field-err";
+    note.setAttribute("role", "alert");
+    note.style.cssText = "display:inline-block;background:#fff;color:#b71c1c;border:1px solid #f5c2c0;border-radius:6px;padding:3px 10px;font-size:14px;line-height:1.4;margin:6px 0 0;font-weight:600";
+    note.textContent = text;
+    var wrap = el.closest(".wpcf7-form-control-wrap") || el;
+    wrap.parentNode.insertBefore(note, wrap.nextSibling);
+    el.addEventListener("input", function once() {
+      el.classList.remove("sgc-invalid"); el.removeAttribute("aria-invalid");
+      if (note.parentNode) note.parentNode.removeChild(note);
+      el.removeEventListener("input", once); el.removeEventListener("change", once);
+    });
+    el.addEventListener("change", function () { el.dispatchEvent(new Event("input")); }, { once: true });
+  }
+
+  function goTo(el) {
+    try { el.scrollIntoView({ behavior: "smooth", block: "center" }); } catch (e) { el.scrollIntoView(); }
+    setTimeout(function () { try { el.focus({ preventScroll: true }); } catch (e) { el.focus(); } }, 350);
+  }
+
+  function fieldName(el) {
+    var lab = el.closest("label");
+    var t = lab ? lab.textContent : (el.getAttribute("aria-label") || el.getAttribute("placeholder") || "");
+    return t.replace(/\(\*\)|\*|\.\.\..*$|VD:.*$/g, "").replace(/\s+/g, " ").trim() || "Thông tin này";
+  }
+
+  function isEmptyRequired(el) {
+    if (!(el.required || el.getAttribute("aria-required") === "true")) return false;
+    var v = (el.value || "").trim();
+    if (el.tagName === "SELECT") return !v || /^-+\s|lựa chọn/i.test(v) && el.selectedIndex === 0;
+    if (el.type === "checkbox") return !el.checked;
+    return !v;
+  }
+
+  // Trả về true nếu form có lỗi (đã báo và cuộn tới ô lỗi đầu tiên).
+  function validate(form, phoneField) {
+    clearErrors(form);
+    var first = null, count = 0;
+    var fields = form.querySelectorAll("input, textarea, select");
+    for (var i = 0; i < fields.length; i++) {
+      var el = fields[i], type = (el.type || "").toLowerCase();
+      if (el.disabled || type === "hidden" || type === "submit" || el.name === HONEYPOT_NAME) continue;
+      var msg = "";
+      if (isEmptyRequired(el)) msg = "Vui lòng nhập " + fieldName(el).toLowerCase() + ".";
+      else if (el === phoneField && !(el.value || "").trim()) msg = "Vui lòng nhập số điện thoại.";
+      else if (el === phoneField && !isVnPhone(normalizePhone(el.value))) msg = "Số điện thoại chưa đúng: di động 10 số hoặc số bàn 11 số.";
+      else if ((type === "email" || el.getAttribute("aria-label") === "Email") && (el.value || "").trim() && !isEmail(el.value.trim())) msg = "Email chưa đúng định dạng.";
+      if (msg) { markField(el, msg); count++; if (!first) first = el; }
+    }
+    if (!first) return false;
+    showMessage(form, count > 1 ? "Còn " + count + " ô chưa đúng, Saigonicom đã đánh dấu đỏ bên trên." : "Còn 1 ô chưa đúng, Saigonicom đã đánh dấu đỏ bên trên.", false);
+    goTo(first);
+    return true;
+  }
+
   function showMessage(form, text, ok) {
     var box = form.querySelector(".sgc-form-msg");
     if (!box) {
@@ -150,35 +216,19 @@
     e.preventDefault();
     e.stopPropagation();
 
+    var phoneField = findPhoneField(form);
+    if (validate(form, phoneField)) return;
     if (looksAutomated(form)) {
       // Người thật điền quá nhanh (ví dụ tự điền) chỉ cần bấm gửi lại.
       showMessage(form, "Vui lòng kiểm tra lại thông tin rồi bấm gửi lần nữa.", false);
+      goTo(form.querySelector(".sgc-form-msg"));
       if (!(form.querySelector('input[name="' + HONEYPOT_NAME + '"]') || {}).value) {
         startedAt[formKey(form)] = Date.now() - MIN_FILL_MS;
       }
       return;
     }
 
-    var phoneField = findPhoneField(form);
-    if (phoneField) {
-      var phone = normalizePhone(phoneField.value);
-      if (!isVnPhone(phone)) {
-        showMessage(form, "Số điện thoại chưa đúng. Vui lòng nhập số di động 10 số hoặc số bàn 11 số.", false);
-        phoneField.focus();
-        return;
-      }
-      phoneField.value = phone;
-    }
-    var emails = form.querySelectorAll('input[type="email"], input[aria-label="Email"]');
-    for (var j = 0; j < emails.length; j++) {
-      var ev = (emails[j].value || "").trim();
-      var required = emails[j].getAttribute("aria-required") === "true" || emails[j].getAttribute("data-required") === "true";
-      if ((ev || (required && !phoneField)) && !isEmail(ev)) {
-        showMessage(form, "Email chưa đúng định dạng.", false);
-        emails[j].focus();
-        return;
-      }
-    }
+    if (phoneField) phoneField.value = normalizePhone(phoneField.value);
 
     var payload = collect(form);
     var cfg = window.SAIGONICOM_TRACKING || {};
