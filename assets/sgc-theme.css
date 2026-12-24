@@ -277,3 +277,6 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px rgba(255,199,44,.6)
 .sgc-fb-card:hover{box-shadow:0 4px 16px rgba(0,0,0,.2)}
 /* Thanh trên cùng: ẩn câu chào dưới 768px để các mục Giới thiệu, Tin tức, Tuyển dụng, Liên hệ không bị dồn chồng lên nút menu */
 @media (max-width:767px){.welcome-text{display:none!important}}
+/* Ô Email và Hotline ở đầu trang: chữ email nhỏ lại một chút; màn hình dưới 1280px ẩn biểu tượng để không chồng lên logo */
+.l-subheader.at_middle .wd-info-box:has(img[alt="email"]) .info-box-content p{font-size:15px;line-height:1.55}
+@media (max-width:1279px){.l-subheader.at_middle .wd-info-box .box-icon-wrapper{display:none}}
