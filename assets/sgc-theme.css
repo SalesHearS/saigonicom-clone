@@ -275,3 +275,5 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px rgba(255,199,44,.6)
 .sgc-fb-card span{font-size:15px}
 .sgc-fb-card strong,.l-footer .sgc-fb-card strong{color:#1877F2!important}
 .sgc-fb-card:hover{box-shadow:0 4px 16px rgba(0,0,0,.2)}
+/* Thanh trên cùng: ẩn câu chào dưới 768px để các mục Giới thiệu, Tin tức, Tuyển dụng, Liên hệ không bị dồn chồng lên nút menu */
+@media (max-width:767px){.welcome-text{display:none!important}}
