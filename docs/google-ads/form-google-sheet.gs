@@ -20,9 +20,9 @@ var SHEET_LOC = 'Bị lọc';
 var HEADERS = ['Thời gian', 'Họ tên', 'Điện thoại', 'Email', 'Nhu cầu / Dịch vụ', 'Nội dung', 'Trang gửi',
   'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'gclid', 'Ghi chú'];
 
-// Email báo khách mới: gửi về chính tài khoản Google đang chạy script (chủ bảng tính).
-// Muốn gửi tới địa chỉ khác thì điền vào đây, ví dụ 'saigonicom@gmail.com'.
-var EMAIL_BAO_KHACH_MOI = '';
+// Email báo khách mới: gửi tới hai email của SAIGONICOM (cách nhau bằng dấu phẩy).
+// Để trống thì gửi về chính tài khoản Google đang chạy script (chủ bảng tính).
+var EMAIL_BAO_KHACH_MOI = 'anhnguyet@saigonicom.com,saigonicom@gmail.com';
 // Chỉ gửi email trong tháng đầu: tự dừng sau hết ngày 22/01/2027 (giờ Việt Nam).
 // Sau ngày này khách vẫn vào trang "Khách" như bình thường.
 var EMAIL_DEN_HET = new Date('2027-01-23T00:00:00+07:00');
