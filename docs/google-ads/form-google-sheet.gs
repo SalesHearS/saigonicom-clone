@@ -56,23 +56,39 @@ function doPost(e) {
 }
 
 // Gửi email báo khách mới. Lỗi gửi mail (hết hạn mức, chưa cấp quyền) không làm mất dòng khách đã ghi.
-function baoKhachMoi_(p, phone) {
+// guiToi: để trống thì gửi tới EMAIL_BAO_KHACH_MOI; hàm thử truyền email riêng để không làm phiền chủ.
+function baoKhachMoi_(p, phone, guiToi) {
   if (new Date() >= EMAIL_DEN_HET) return;
   try {
-    var to = EMAIL_BAO_KHACH_MOI || Session.getEffectiveUser().getEmail();
+    var to = guiToi || EMAIL_BAO_KHACH_MOI || Session.getEffectiveUser().getEmail();
     if (!to) return;
-    MailApp.sendEmail(to, 'Khách mới từ website SAIGONICOM: ' + (clean_(p.hoTen) || phone),
-      'Họ tên: ' + clean_(p.hoTen) + '\nĐiện thoại: ' + phone + '\nEmail: ' + clean_(p.email) +
-      '\nNhu cầu: ' + clean_(p.nhuCau) + '\nNội dung: ' + clean_(p.noiDung) + '\nTrang: ' + clean_(p.trang) +
-      '\n\nDanh sách đầy đủ ở trang "Khách" của bảng tính SAIGONICOM - Khách để lại thông tin.');
+    var trang = clean_(p.trang);
+    var nguon = clean_(p.gclid) ? 'Google Ads (có mã gclid)'
+      : clean_(p.utm_source) ? clean_(p.utm_source) + (clean_(p.utm_medium) ? ' / ' + clean_(p.utm_medium) : '')
+      : 'Không có mã quảng cáo (tự tìm, gõ trực tiếp hoặc giới thiệu)';
+    var sheetUrl = '';
+    try { sheetUrl = SpreadsheetApp.getActiveSpreadsheet().getUrl(); } catch (e2) {}
+    var body = 'Họ tên: ' + clean_(p.hoTen) + '\nĐiện thoại: ' + phone + '\nEmail: ' + clean_(p.email) +
+      '\nNhu cầu: ' + clean_(p.nhuCau) + '\nNội dung: ' + clean_(p.noiDung) +
+      '\n\nKhách gửi từ trang:\n' + (trang || '(không rõ)') +
+      '\n\nNguồn khách: ' + nguon +
+      '\nutm_source: ' + clean_(p.utm_source) + '\nutm_medium: ' + clean_(p.utm_medium) +
+      '\nutm_campaign: ' + clean_(p.utm_campaign) + '\nutm_term: ' + clean_(p.utm_term) +
+      '\ngclid: ' + clean_(p.gclid) +
+      '\n\nXem danh sách khách đầy đủ (trang "Khách"):\n' + (sheetUrl || 'bảng tính SAIGONICOM - Khách để lại thông tin');
+    MailApp.sendEmail(to, 'Khách mới từ website SAIGONICOM: ' + (clean_(p.hoTen) || phone), body);
   } catch (err) {
     console.error('Không gửi được email báo khách mới: ' + err);
   }
 }
 
-// Chạy một lần trong trình soạn thảo để Google hỏi quyền gửi email và thử gửi 1 email.
+// Chạy trong trình soạn thảo để thử: chỉ gửi 1 email tới sales.hears@gmail.com (không gửi cho chủ).
 function thuGuiEmail() {
-  baoKhachMoi_({ hoTen: 'TEST email báo khách mới', nhuCau: 'Thử', trang: 'trình soạn thảo Apps Script' }, '0000000000');
+  baoKhachMoi_({
+    hoTen: 'TEST email báo khách mới', nhuCau: 'Văn phòng ảo Đà Nẵng', noiDung: 'Email thử có link theo dõi',
+    trang: 'https://saigonicom.vn/cho-thue-van-phong-gia-re/cho-thue-van-phong-ao-gia-re/van-phong-ao-da-nang/?utm_source=google&utm_medium=cpc&utm_campaign=van-phong-ao-da-nang',
+    utm_source: 'google', utm_medium: 'cpc', utm_campaign: 'van-phong-ao-da-nang', utm_term: 'van phong ao da nang', gclid: 'TEST-GCLID'
+  }, '0912442348', 'sales.hears@gmail.com');
 }
 
 function doGet() {
