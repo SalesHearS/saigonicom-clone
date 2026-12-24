@@ -9,7 +9,7 @@
  *   --sgc-vang      #FFC72C  điểm nhấn, nền phụ (dùng chữ nâu đậm, 10:1)
  *   --sgc-vang-nhat #FFF6DB  nền khối nhẹ
  *   --sgc-nau       #2B1A0A  chữ tiêu đề
- *   --sgc-nau-chan  #6A2C05  nền chân trang
+ *   --sgc-nau-chan  #7A2410  nền chân trang (đỏ cam đậm, màu Hỏa)
  */
 :root{
   --sgc-cam-dam:#C4500A;
@@ -18,7 +18,7 @@
   --sgc-vang:#FFC72C;
   --sgc-vang-nhat:#FFF6DB;
   --sgc-nau:#2B1A0A;
-  --sgc-nau-chan:#6A2C05;
+  --sgc-nau-chan:#7A2410;
 
   --color-header-top-bg:#FFC72C;
   --color-header-top-bg-grad:linear-gradient(90deg,#FFC72C,#F5B21B);
@@ -57,13 +57,13 @@
   --color-alt-content-overlay:rgba(196,80,10,0.85);
   --color-alt-content-overlay-grad:rgba(196,80,10,0.85);
 
-  --color-footer-bg:#4A1F03;
-  --color-footer-bg-grad:#4A1F03;
+  --color-footer-bg:#4E1407;
+  --color-footer-bg-grad:#4E1407;
   --color-footer-text:rgba(255,255,255,0.8);
   --color-footer-link:rgba(255,255,255,0.85);
   --color-footer-link-hover:#FFC72C;
-  --color-subfooter-bg:#6A2C05;
-  --color-subfooter-bg-grad:#6A2C05;
+  --color-subfooter-bg:#7A2410;
+  --color-subfooter-bg-grad:#7A2410;
   --color-subfooter-link-hover:#FFC72C;
 }
 
@@ -125,7 +125,7 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px rgba(255,199,44,.6)
 .l-footer .l-section.color_footer-top a{color:#fff}
 .l-footer .l-section.color_footer-top a:hover{color:#FFC72C}
 .l-footer .l-section.color_footer-top u,.l-footer .l-section.color_footer-top strong{color:#FFD766}
-.l-footer .l-section.color_footer-bottom{background:#3A1802!important;color:rgba(255,255,255,.75)}
+.l-footer .l-section.color_footer-bottom{background:#4E1407!important;color:rgba(255,255,255,.75)}
 .l-footer .l-section.color_footer-bottom a{color:#FFC72C}
 
 /* Khối báo giá có ảnh cô chủ */
@@ -288,3 +288,24 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px rgba(255,199,44,.6)
 @media (max-width:1023px){.sgc-hdr-contact{display:none}}
 @media (min-width:1024px) and (max-width:1199px){.sgc-hdr-contact{gap:20px}
 .sgc-hdr-ic{display:none}}
+
+/* Chân trang làm lại (24/12/2026): nền đỏ cam đậm theo màu Hỏa của logo, các cột và ô văn phòng đều nhau */
+.l-footer .sgc-footer{background:linear-gradient(160deg,#8A2A0B 0%,#6E1F0B 100%);color:#FFF3EA;padding:44px 0 36px}
+.sgc-footer .sgc-f-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;gap:32px;align-items:start}
+.sgc-footer .sgc-f-brand img{width:220px;height:auto;margin-bottom:14px}
+.sgc-footer p{margin:0 0 6px;line-height:1.55}
+.sgc-footer .sgc-f-name{font-weight:700;font-size:17px;color:#fff;letter-spacing:.2px}
+.sgc-footer .sgc-fb-card{margin-top:16px;max-width:340px}
+.sgc-footer .sgc-foot-h{color:#FFC72C!important;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;margin:4px 0 14px;padding-bottom:8px;border-bottom:2px solid rgba(255,199,44,.55);display:inline-block}
+.sgc-footer a{color:#fff;text-decoration:none}
+.sgc-footer a:hover{color:#FFC72C}
+.sgc-footer .sgc-f-big{font-size:22px;font-weight:700;color:#FFD36B}
+.sgc-footer .sgc-f-sub{font-size:13px;color:rgba(255,243,234,.78)}
+.sgc-footer .sgc-f-links{list-style:none;margin:0;padding:0}
+.sgc-footer .sgc-f-links li{margin:0 0 8px}
+.sgc-footer .sgc-f-vp-h{display:block;width:max-content;margin-top:40px}
+.sgc-footer .sgc-f-offices{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sgc-footer .sgc-f-vp{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,211,107,.22);line-height:1.5;font-size:14.5px}
+.sgc-footer .sgc-f-vp strong{color:#FFD36B;font-size:15px}
+@media (max-width:1023px){.sgc-footer .sgc-f-top{grid-template-columns:1fr 1fr}.sgc-footer .sgc-f-offices{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.l-footer .sgc-footer{padding:32px 0 24px}.sgc-footer .l-section-h{padding-left:20px;padding-right:20px}.sgc-footer .sgc-f-top{grid-template-columns:1fr 1fr;gap:22px 16px}.sgc-footer .sgc-f-brand,.sgc-footer .sgc-f-top>.sgc-f-col:nth-child(2){grid-column:1/-1}.sgc-footer .sgc-f-links li{font-size:14.5px}.sgc-footer .sgc-f-offices{grid-template-columns:1fr}}
