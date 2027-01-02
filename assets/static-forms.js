@@ -232,13 +232,17 @@
 
     var payload = collect(form);
     var cfg = window.SAIGONICOM_TRACKING || {};
-    if (typeof window.saigonicomTrackLead === "function") window.saigonicomTrackLead("form_submit");
+    // Chỉ tính chuyển đổi "gửi form" khi thông tin đã gửi tới Google Sheet (hoặc đã mở email).
+    function trackSent() {
+      if (typeof window.saigonicomTrackLead === "function") window.saigonicomTrackLead("form_submit");
+    }
 
     if (cfg.formEndpoint) {
       var body = new URLSearchParams();
       for (var k in payload.data) body.append(k, payload.data[k]);
       fetch(cfg.formEndpoint, { method: "POST", body: body, mode: "no-cors" })
         .then(function () {
+          trackSent();
           showMessage(form, "Cảm ơn bạn! Saigonicom sẽ gọi lại trong giờ làm việc.", true);
           form.reset();
         })
@@ -248,6 +252,7 @@
       return;
     }
 
+    trackSent();
     var subject = encodeURIComponent("Lien he tu website Saigonicom");
     window.location.href = "mailto:saigonicom@gmail.com?subject=" + subject + "&body=" + encodeURIComponent(payload.lines.join("\n"));
     showMessage(form, "Ứng dụng email sẽ mở để gửi thông tin. Nếu không mở được, bạn vui lòng gọi 0912 442 348 hoặc nhắn Zalo.", true);
